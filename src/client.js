@@ -53,11 +53,11 @@ async function demoGetProduct(id) {
 
 async function demoListProducts() {
   return new Promise((resolve) => {
-    console.log('\n📡 Streaming products (category=Electronics)...');
-    const call = productClient.ListProducts({ category: 'Electronics', max_price: 0 });
+    console.log('\n📡 Streaming all products...');
+    const call = productClient.ListProducts({ category: '', max_price: 0 });
     const results = [];
     call.on('data', (product) => {
-      console.log(`  ← ${product.name} ($${product.price})`);
+      console.log(`  ← [${product.id}] ${product.name} ($${product.price})`);
       results.push(product);
     });
     call.on('end', () => {
