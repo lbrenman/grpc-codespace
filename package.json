@@ -1,0 +1,16 @@
+{
+  "name": "grpc-codespace",
+  "version": "1.0.0",
+  "description": "gRPC API server with multiple services and all four streaming patterns, designed for GitHub Codespaces",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "client": "node src/client.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.12.0",
+    "@grpc/proto-loader": "^0.7.13",
+    "uuid": "^10.0.0"
+  }
+}
